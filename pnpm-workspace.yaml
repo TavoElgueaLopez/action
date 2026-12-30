@@ -27,3 +27,4 @@ overrides:
 
 shellEmulator: true
 trustPolicy: no-downgrade
+trustLockfile: true
